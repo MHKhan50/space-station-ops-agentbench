@@ -117,7 +117,7 @@ Findings:
    2182 and 348 false alarm runs. The forecast detector finds 57 of 69 SMAP anomalies with 279 false runs (event F1
    0.28) and 29 of 36 MSL anomalies with 162 (event F1 0.26).
 3. **Tuning the threshold on test labels inflates point-adjusted F1 further and hurts event F1.** The tuned setting
-   pushes every detector to 0.85-0.95 point-adjusted F1 by alarming more often; on SMAP the forecast detector's
+   raises point-adjusted F1 to 0.73-0.95 for every detector, mostly by alarming more often; on SMAP the forecast detector's
    event F1 drops from 0.28 to 0.19 and its false runs rise from 279 to 476.
 4. **Results tables that report only point-adjusted F1 on these datasets cannot separate real detectors from
    chance.** Reporting event-level recall together with false alarm counts, and a random control, avoids this.
