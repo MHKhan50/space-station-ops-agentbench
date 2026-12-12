@@ -23,7 +23,7 @@ def main(path, out):
             ax[j].bar(x + (i - 1) * w, [R[f"{d}|{thr}"][m] for d in dets], w, color=COL[m], label=LAB[m],
                       edgecolor="white", linewidth=1)
         ax[j].set_xticks(x); ax[j].set_xticklabels([names[d] for d in dets])
-        ax[j].set_title({"train-q": "Threshold from training data", "oracle": "Threshold tuned on test labels"})
+        ax[j].set_title({"train-q": "Threshold from training data", "oracle": "Threshold tuned on test labels"}[thr])
         ax[j].set_ylim(0, 1); ax[j].grid(axis="y", alpha=0.3); ax[j].spines[["top", "right"]].set_visible(False)
     ax[0].set_ylabel(f"{s['spacecraft']}: {s['channels']} channels, {s['anomaly_intervals']} anomalies")
     ax[0].legend(frameon=False, fontsize=9)
