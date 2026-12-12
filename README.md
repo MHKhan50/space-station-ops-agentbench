@@ -19,7 +19,7 @@ A local-first web dashboard and research simulator for safety-gated multi-agent 
 ## macOS / VS Code setup
 
 ```bash
-cd space-station-ops-agentbench
+cd spacecraft-telemetry-anomaly-evaluation
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
