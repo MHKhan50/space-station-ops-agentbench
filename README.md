@@ -73,3 +73,12 @@ These are background references, not live data integrations.
 ## License
 
 MIT.
+
+## Real-data study: spacecraft telemetry anomalies (in progress)
+
+`telemetry_study/telemetry_study.py` uses the expert-labelled SMAP and MSL telemetry released with Hundman et al.
+(KDD 2018). It asks how much the scoring rule decides a detector's result: a random control, a z-score and a
+forecast-error detector are scored by point F1, point-adjusted F1 and event F1, with thresholds set from training
+data or tuned on the test labels. Kaggle CPU notebooks: `notebooks/telemetry_smap_cpu.ipynb` and
+`notebooks/telemetry_msl_cpu.ipynb`. Results will be added here.
+
