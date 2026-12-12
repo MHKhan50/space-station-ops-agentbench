@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Spacecraft telemetry anomaly detection: point adjustment ranks a random detector first on SMAP and MSL"
+abstract: "On the expert-labelled SMAP and MSL telemetry (Hundman et al., 2018), uniform random scores reach point-adjusted F1 of 0.95 and 0.84 with thresholds from training data, above a z-score and a forecast-error detector; event-level F1 with false-alarm counts orders the detectors sensibly. Includes a synthetic multi-agent operations prototype."
+version: 0.1.0
+date-released: 2026-12-12
+type: software
+license: MIT
+repository-code: "https://github.com/MHKhan50/spacecraft-telemetry-anomaly-evaluation"
+authors:
+  - family-names: Hussain
+    given-names: Muzammal
+    affiliation: "Independent researcher, Glasgow, United Kingdom"
+    orcid: "https://orcid.org/0009-0001-2570-5686"
+keywords:
+  - anomaly detection
+  - spacecraft telemetry
+  - evaluation metrics
+  - point adjustment
+  - SMAP
+  - MSL

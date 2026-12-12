@@ -1,0 +1,72 @@
+{
+ "spacecraft": "SMAP",
+ "channels": 55,
+ "anomaly_intervals": 69,
+ "test_steps": 444035,
+ "anomalous_share": 0.1284650984719673,
+ "results": {
+  "random|train-q": {
+   "point_f1": 0.010578812150521383,
+   "point_adjusted_f1": 0.9536695222114281,
+   "event_recall": 0.5797101449275363,
+   "event_precision": 0.018001800180018002,
+   "event_f1": 0.034919249236141425,
+   "events": 69,
+   "found": 40,
+   "false_alarm_runs": 2182
+  },
+  "random|oracle": {
+   "point_f1": 0.01601965601965602,
+   "point_adjusted_f1": 0.9545921405822494,
+   "event_recall": 0.7246376811594203,
+   "event_precision": 0.01414027149321267,
+   "event_f1": 0.027739251040221916,
+   "events": 69,
+   "found": 50,
+   "false_alarm_runs": 3486,
+   "test_quantile": 0.9910338983050848
+  },
+  "zscore|train-q": {
+   "point_f1": 0.3827139591974943,
+   "point_adjusted_f1": 0.5763148874018212,
+   "event_recall": 0.5942028985507246,
+   "event_precision": 0.04586129753914989,
+   "event_f1": 0.08515057113187953,
+   "events": 69,
+   "found": 41,
+   "false_alarm_runs": 853
+  },
+  "zscore|oracle": {
+   "point_f1": 0.1348678878262279,
+   "point_adjusted_f1": 0.8485730661111162,
+   "event_recall": 0.7246376811594203,
+   "event_precision": 0.02553626149131767,
+   "event_f1": 0.0493339911198816,
+   "events": 69,
+   "found": 50,
+   "false_alarm_runs": 1908,
+   "test_quantile": 0.9571694915254239
+  },
+  "forecast|train-q": {
+   "point_f1": 0.33884328829397653,
+   "point_adjusted_f1": 0.5012475646853745,
+   "event_recall": 0.8260869565217391,
+   "event_precision": 0.16964285714285715,
+   "event_f1": 0.2814814814814815,
+   "events": 69,
+   "found": 57,
+   "false_alarm_runs": 279
+  },
+  "forecast|oracle": {
+   "point_f1": 0.10881643451871449,
+   "point_adjusted_f1": 0.8892118685899194,
+   "event_recall": 0.8260869565217391,
+   "event_precision": 0.10694183864915573,
+   "event_f1": 0.1893687707641196,
+   "events": 69,
+   "found": 57,
+   "false_alarm_runs": 476,
+   "test_quantile": 0.9825677966101696
+  }
+ }
+}
