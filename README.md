@@ -1,5 +1,7 @@
 # Spacecraft Telemetry Anomaly Evaluation, with the OrbitalOps operations prototype
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25132094.svg)](https://doi.org/10.5281/zenodo.25132094)
+
 Version `0.1.0`: real-data study on SMAP and MSL telemetry, plus a synthetic operations prototype.
 
 A local-first web dashboard and research simulator for safety-gated multi-agent space mission operations.
